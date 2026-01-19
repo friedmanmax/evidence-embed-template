@@ -14,7 +14,7 @@
 		"@evidence-dev/preprocess": "workspace:*",
 		"@evidence-dev/sdk": "workspace:*",
 		"@evidence-dev/tailwind": "workspace:*",
-		"@sveltejs/kit": "2.20.6",
+		"@sveltejs/kit": "2.49.5",
 		"cross-env": "^7.0.3",
 		"svelte": "4.2.19"
 	},
