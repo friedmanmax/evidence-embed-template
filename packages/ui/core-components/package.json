@@ -59,7 +59,7 @@
 		"echarts-stat": "1.2.0",
 		"export-to-csv": "0.2.1",
 		"leaflet": "^1.9.4",
-		"lodash": "^4.17.21",
+		"lodash": "^4.18.1",
 		"nanoid": "3.3.8",
 		"perfect-debounce": "^1.0.0",
 		"prismjs": "1.29.0",
